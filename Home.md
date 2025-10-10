@@ -37,8 +37,8 @@ Current=sddm-flower-theme" | sudo tee /etc/sddm.conf
 
 if you want to change the background you can take any image and cp it like this on both background
 
-sudo cp ~/Downloads/Sddm.jpg /usr/share/sddm/themes/sddm-flower-theme/Backgrounds/background2.png
-sudo cp ~/Downloads/Sddm.jpg /usr/share/sddm/themes/sddm-flower-theme/Backgrounds/background.png
+`sudo cp ~/Downloads/Sddm.jpg /usr/share/sddm/themes/sddm-flower-theme/Backgrounds/background2.png`
+`sudo cp ~/Downloads/Sddm.jpg /usr/share/sddm/themes/sddm-flower-theme/Backgrounds/background.png`
 
 where Sddm.jpg is the name of your image
 
