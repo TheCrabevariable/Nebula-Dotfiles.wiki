@@ -37,7 +37,7 @@ then you will copy paste it in with
 
 If you want to change background you can add any image in your download directory and do
 
-sudo cp ~/Downloads/Sddm.jpg /usr/share/sddm/themes/sddm-flower-theme/Backgrounds/background2.png
-sudo cp ~/Downloads/Sddm.jpg /usr/share/sddm/themes/sddm-flower-theme/Backgrounds/background.png
+`sudo cp ~/Downloads/Sddm.jpg /usr/share/sddm/themes/sddm-flower-theme/Backgrounds/background2.png`
+`sudo cp ~/Downloads/Sddm.jpg /usr/share/sddm/themes/sddm-flower-theme/Backgrounds/background.png`
 
 where Sddm.jpg is your image 
