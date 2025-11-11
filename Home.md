@@ -10,7 +10,7 @@ You will go on hyprland(by typing hyprland in a tty and use Super(the windows ke
 
 First use your terminal and install all packages 
 
-`Sudo pacman -S hyprcursor hyprgraphics hypridle hyprland hyprland-protocols hyprland-qt-support hyprland-qtutils hyprlang hyprlock hyprpaper hyprpicker hyprpolkitagent hyprshot hyprutils hyprwayland-scanner xdg-desktop-portal-hyprland discover discord steam wofi ghostty thunderbird gnome-disk-utility ntfs-3g thunar mpv libreoffice sddm waybar flatpak mako otf-font-awesome kate nano imagemagick power-profiles-daemon gvfs tumbler nwg-look gnome-themes-standard gamemode pacman-contrib rmpc mpd mpd-mpris bluetui dolphin gvfs-gphoto2 gvfs-mtp mtpfs firefox gimp kdenlive `
+`Sudo pacman -S hyprcursor hyprgraphics hypridle hyprland hyprland-protocols hyprland-qt-support hyprland-guiutils hyprlang hyprlock hyprpaper hyprpicker hyprpolkitagent hyprshot hyprutils hyprwayland-scanner xdg-desktop-portal-hyprland discover discord steam wofi ghostty thunderbird gnome-disk-utility ntfs-3g thunar mpv libreoffice sddm waybar flatpak mako otf-font-awesome kate nano imagemagick power-profiles-daemon gvfs tumbler nwg-look gnome-themes-extra gamemode pacman-contrib rmpc mpd mpd-mpris bluetui gvfs-gphoto2 gvfs-mtp mtpfs firefox gimp kdenlive `
 
 It will be all you need (tbh you dont need stuff like ntfs-3g unless you use an ntfs external drive like me).
 Once the dl is done you just need to put the file in you ~/.config and start some services 
