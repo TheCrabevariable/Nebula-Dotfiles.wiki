@@ -9,7 +9,8 @@ to change your shell to zsh(change zsh for others Shells)
 
 
 now you can open the terminal and type 
-install (sudo pacman -S)
-remove (sudo pacman -Rns)
-update (sudo pacman -Syu)
-clean (sudo pacman -Scc)
+
+* install (sudo pacman -S)
+* remove (sudo pacman -Rns)
+* update (sudo pacman -Syu)
+* clean (sudo pacman -Scc)
