@@ -1,3 +1,5 @@
+This mpd conf only work with Pipewire, please do your own research for pulseaudio(its just change 2 pipewire line with pulseaudio)
+
 to enable mpd you can use 
 
 `systemctl enable --user mpd`
