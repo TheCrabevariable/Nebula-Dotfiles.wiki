@@ -33,4 +33,14 @@ then on another pc you can
 
 `OLLAMA_HOST={IP OF OLAMA PC}:11434 ollama run {Model}`
 
+AND IF you want a openwebui you could do it with docker 
+
+`sudo docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main`
+
+and connect to it with either
+
+http://{IP ADDRESS of server}:3000
+
+
+
 
