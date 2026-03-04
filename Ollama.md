@@ -39,8 +39,11 @@ AND IF you want a openwebui you could do it with docker
 
 and connect to it with either
 
-http://{IP ADDRESS of server}:3000
+`http://{IP ADDRESS of server}:3000`
 
+or 
 
+`http://localhost:3000`
 
+if on this pc
 
