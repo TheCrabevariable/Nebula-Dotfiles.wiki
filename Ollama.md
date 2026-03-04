@@ -20,3 +20,17 @@ after you can use systemctl to start ollama with the pc (important for server wi
 to get your model running and talk to it (if you alsa have the same than me you can write zeta and it will run) you will need to use this command
 `ollama run "modelname"`
 
+
+IF you wish to load Ollama from another machine you can add this line to 
+
+`/usr/lib/systemd/ollama.service`
+
+under Service
+
+`Environment="OLLAMA_HOST=0.0.0.0"`
+
+then on another pc you can 
+
+OLLAMA_HOST={IP OF OLAMA PC}:11434 ollama run {Model}
+
+
