@@ -31,6 +31,6 @@ under Service
 
 then on another pc you can 
 
-OLLAMA_HOST={IP OF OLAMA PC}:11434 ollama run {Model}
+`OLLAMA_HOST={IP OF OLAMA PC}:11434 ollama run {Model}`
 
 
