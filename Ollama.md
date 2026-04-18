@@ -21,15 +21,28 @@ to get your model running and talk to it (if you alsa have the same than me you 
 `ollama run "modelname"`
 
 
-IF you wish to load Ollama from another machine you can add this line to 
+IF you wish to load Ollama from another machine  
 
-`/usr/lib/systemd/ollama.service`
+Run these commands:
 
-under Service
+`sudo systemctl edit ollama.service`
 
-`Environment="OLLAMA_HOST=0.0.0.0"`
+This opens an editor. Add these lines:
+[Service]
+Environment="OLLAMA_HOST=0.0.0.0:11434"
+Environment="OLLAMA_ORIGINS=*"
 
-then on another pc you can 
+Save and exit, then:
+
+`sudo systemctl daemon-reload`
+`sudo systemctl restart ollama`
+
+Verify it's listening:
+
+`ss -ltnp | grep 11434`
+
+You should see *:11434 or 0.0.0.0:11434 instead of 127.0.0.1:11434.
+Then from the other PC, access it 
 
 `OLLAMA_HOST={IP OF OLAMA PC}:11434 ollama run {Model}`
 
