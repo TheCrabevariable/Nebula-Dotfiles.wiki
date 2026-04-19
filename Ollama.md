@@ -28,13 +28,17 @@ Run these commands:
 `sudo systemctl edit ollama.service`
 
 This opens an editor. Add these lines:
+
 [Service]
+
 Environment="OLLAMA_HOST=0.0.0.0:11434"
+
 Environment="OLLAMA_ORIGINS=*"
 
 Save and exit, then:
 
 `sudo systemctl daemon-reload`
+
 `sudo systemctl restart ollama`
 
 Verify it's listening:
@@ -59,4 +63,8 @@ or
 `http://localhost:3000`
 
 if on this pc
+
+if you want to update docker openwebui
+
+`sudo docker rm -f open-webui && sudo docker pull ghcr.io/open-webui/open-webui:main && sudo docker run -d -p 3000:8080 --add-host=host.docker.internal:host-gateway -v open-webui:/app/backend/data --name open-webui --restart always ghcr.io/open-webui/open-webui:main`
 
